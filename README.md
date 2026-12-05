@@ -73,3 +73,70 @@ The following classification algorithms were implemented:
 
 ## 📊 Model Performance
 
+Six classification models were evaluated using accuracy, precision, recall and F1-score.
+
+| Model | Accuracy |
+|---|---:|
+| Logistic Regression | 96.50% |
+| Decision Tree | 83.00% |
+| Random Forest | 88.00% |
+| KNN | 50.00% |
+| SVM | 89.50% |
+| Gradient Boosting | 91.25% |
+| **Tuned Logistic Regression** | **98.25%** |
+
+### Best Model
+
+The tuned Logistic Regression model achieved the highest test accuracy of **98.25%** after hyperparameter tuning using GridSearchCV with 5-fold cross-validation.
+
+### Best Hyperparameters
+
+- C: 100
+- Solver: lbfgs
+- Maximum Iterations: 1000
+
+### Final Evaluation Metrics
+
+- Accuracy: 98.25%
+- Precision: 98.26%
+- Recall: 98.25%
+- F1-Score: 98.25%
+
+## 🔍 Feature Importance
+
+Permutation Importance was used to identify the most influential features.
+
+Top important features:
+
+| Feature | Importance |
+|---|---:|
+| RAM | 0.70700 |
+| Battery Power | 0.23400 |
+| Pixel Width | 0.12425 |
+| Pixel Height | 0.11725 |
+| Mobile Weight | 0.02400 |
+
+RAM was identified as the most influential feature, followed by battery power.
+
+## 💡 Business Insights
+
+- Prioritize RAM configurations when designing mobile phones.
+- Consider battery capacity when developing products for different price segments.
+- Improve display resolution to differentiate product categories.
+- Develop products targeting all four price ranges.
+- Use Machine Learning predictions to support data-driven pricing decisions.
+
+## 🏁 Conclusion
+
+The project successfully developed a Machine Learning classification model for predicting mobile phone price categories based on technical specifications.
+
+After comparing six classification algorithms and performing hyperparameter tuning, Logistic Regression achieved the best test accuracy of 98.25%.
+
+The analysis identified RAM and battery power as the most influential features. These findings can help mobile companies understand product specifications and make informed pricing and product development decisions.
+
+## 👩‍💻 Project Details
+
+**Project Name:** Cellphone Price Prediction  
+**Project ID:** PRCP-1009  
+**Domain:** Data Science / Machine Learning  
+**Problem Type:** Multi-class Classification
